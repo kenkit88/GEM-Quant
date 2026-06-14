@@ -4,3 +4,4 @@ pandas
 lxml
 plotly
 deep-translator
+streamlit-keyup
